@@ -6,6 +6,7 @@ collection: markdown
 
 ![Kernel approximations of a noisy sine function with increasing bandwidth](/images/BloodyKernel.png)
 
+```r
 #-----------------------------------------------------------------
 # Kernel Density Estimation with Increasing Thickening
 
@@ -56,4 +57,4 @@ legend("bottomright", legend = sprintf("h = %.2f", h_values[c(1, 5, 10)]),
 	  col = rgb(1, 0, 0, h_values[c(1, 5, 10)]/0.6), lwd = 2, bty = "n", title="bloody kernel")
 
 #-------------------------------------------------------------------
-
+```
