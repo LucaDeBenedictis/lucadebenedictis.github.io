@@ -8,7 +8,7 @@ excerpt: 'The paper is about the application of propensity score matching to tra
 date: 2017-08-01
 venue: 'Journal of the Royal Statistical Society - Series C'
 #slidesurl: 'http://lucadebenedictis.github.io/files/Basile-DeBenedictis-Durban-Fagian-Salido_2021 - Slides.pdf'
-paperurl: 'Journal of the Royal Statistical Society - Series C,'
+paperurl: 'https://doi.org/10.1111/rssc.12173'
 citation: 'Arpino, B., De Benedictis, L. & Mattei A. (2017). &quotImplementing propensity score matching with network data: the effect of the General Agreement on Tariffs and Trade on bilateral trade&quot; <i>Journal of the Royal Statistical Society - Series C</i>. 66(3), 537–554.'
 ---
 

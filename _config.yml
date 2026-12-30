@@ -50,11 +50,11 @@ author:
   dribbble         : # Username
   github           : "LucaDeBenedictis"
   kaggle           : # Username  
-  stackoverflow    : "https://stackoverflow.com/users/18784982/luca-de-benedictis"    
+  stackoverflow    : "18784982/luca-de-benedictis"    
 
   # Social media
   artstation       : # Username
-  bluesky          : "@ldb-62.bsky.social"
+  bluesky          : "ldb-62.bsky.social"
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -63,7 +63,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/luca-de-benedictis-333594a/"
+  linkedin         : "luca-de-benedictis-333594a"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
