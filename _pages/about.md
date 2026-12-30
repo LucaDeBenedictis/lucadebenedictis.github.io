@@ -18,4 +18,3 @@ redirect_from:
 One way of looking at the content of this webpage is the following DAG:
 
 ![Voronoi](/images/webpage2025.png){: .align-center width="550px"}
-    ```
