@@ -1,8 +1,10 @@
 ---
 title: "Bloody Kernel"
-excerpt: "This is the best smooth interpolator I ever produced: <br/><img src='/images/BloodyKernel.pdf'>"
+excerpt: "This is the best smooth interpolator I ever produced: <br/><img src='/images/BloodyKernel.png' alt='Kernel approximations of a noisy sine function with increasing bandwidth'>"
 collection: markdown
 ---
+
+![Kernel approximations of a noisy sine function with increasing bandwidth](/images/BloodyKernel.png)
 
 #-----------------------------------------------------------------
 # Kernel Density Estimation with Increasing Thickening
